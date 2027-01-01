@@ -1,0 +1,15 @@
+{
+  "name": "india-forms",
+  "version": "1.0.0",
+  "description": "GSTIN, PAN, IFSC, PIN code and mobile checks, rupee formatting, amount in words and GST split for Indian business forms.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "files": ["index.js", "index.d.ts"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "author": "Zidio Development Private Limited (https://zidio.in)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/zidiodev/india-forms.git" }
+}
